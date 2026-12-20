@@ -7019,7 +7019,7 @@
    "id": "site-sem-slop",
    "type": "skill",
    "name": "Site sem slop",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "author": "QualiIT",
    "description": "Cria sites e landing pages que impressionam e não parecem feitos por IA. O site ganha momentos \"uau\" de verdade (herói em WebGL/3D/partículas, narrativa presa no scroll, texto que se monta, cursor magnético, hotspots, rastro de imagens), tirados de 24 sites premiados (Stripe, Linear, Lusion, Igloo, Apple, Sonos, Resn e outros) e entregues como efeitos prontos e testados. Também cuida de direção de arte, tipografia e copy específica, e confere tudo num navegador real. Use SEMPRE que o pedido for criar, montar, refazer ou melhorar um site, landing page, página de produto, portfólio, página institucional, página de captura ou hero, mesmo que o usuário não fale em design. Use também quando ele disser que um site está \"genérico\", \"com cara de IA\", \"sem graça\", \"sem personalidade\", \"parado\", \"template\", ou pedir para \"deixar top / chamativo / moderno / com efeitos\".",
    "tags": [
